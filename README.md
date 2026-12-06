@@ -37,9 +37,9 @@ Each repository is a numbered sheet (`U1`, `U2`, ...) of the same datasheet as m
 | Sheet | Project | What it does |
 | --- | --- | --- |
 | `U2` | [**notion-better-export**](https://github.com/S-k404/notion-better-export) | Exports a whole Notion workspace into Obsidian: real folders, linked CSVs and Bases that mirror your Notion views. |
-| `U3` | [**music-tools**](https://github.com/S-k404/music-tools) | A CLI (`mt`) for cleaning up a local music library: cover and artist art, lyrics, wrong tags, duplicates, unknown songs (Shazam) and messy folders. Every tool previews first. |
+| `U3` | [**music-tools**](https://github.com/S-k404/music-tools) | A CLI (`mt`) for cleaning up a local music library: cover and artist art, lyrics, wrong tags, duplicates, unknown songs (Shazam), messy folders, mix chapters and loudness. Every tool previews first. |
 | `U4` | [**better-vert**](https://github.com/S-k404/better-vert) | Local-first universal converter: 250+ formats through FFmpeg and ImageMagick, anything to Markdown, PDF merge and split. Web UI and CLI in one Docker container. |
-| `U9` | [**grab**](https://github.com/S-k404/grab) | Fast parallel batch downloader for videos, images and files (`yt-dlp`, `gallery-dl`, `aria2c`) with a CLI, web GUI, Mac app and browser extension, plus a headless-browser fallback for pages they don't know. |
+| `U9` | [**grab**](https://github.com/S-k404/grab) | Fast parallel batch downloader for videos, images and files (`yt-dlp`, `gallery-dl`, `aria2c`) on macOS and Windows 11: a CLI, web GUI, Mac app and browser extension, a picker for profiles and playlists, and a headless-browser fallback for pages they don't know. |
 | `U21` | [**openfoam-mac-suite**](https://github.com/S-k404/openfoam-mac-suite) | Turnkey OpenFOAM v2512 CFD environment for macOS and Windows 11 (WSL2), with native ParaView, live convergence dashboard and aerodynamics toolkit. |
 
 ### Hardware
