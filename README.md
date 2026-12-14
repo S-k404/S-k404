@@ -26,42 +26,43 @@ Each repository is a numbered sheet (`U1`, `U2`, ...) of the same datasheet as m
 
 ### Local AI and audio
 
-| Sheet | Project | What it does |
-| --- | --- | --- |
-| `U1` | [**kokoro-audiobook-studio**](https://github.com/S-k404/kokoro-audiobook-studio) | Turns textbooks and technical PDFs into chaptered M4B audiobooks, fully local on Apple Silicon (Kokoro TTS, Metal GPU) and Windows 11 (CUDA/CPU). |
-| `U6` | [**odysseus-notion-skill**](https://github.com/S-k404/odysseus-notion-skill) | A read-only Notion tool and skill for the Odysseus local-model agent: search and read Notion live, nothing cached to disk. |
-| `U7` | [**odysseus-speech-tools**](https://github.com/S-k404/odysseus-speech-tools) | A local OpenAI-compatible speech engine for Odysseus (Kokoro TTS + Faster-Whisper STT), document narrators and a PDF-to-audiobook converter. |
+| Sheet | Project | Status | What it does |
+| --- | --- | --- | --- |
+| `U1` | [**kokoro-audiobook-studio**](https://github.com/S-k404/kokoro-audiobook-studio) | Shipped | Turns textbooks and technical PDFs into chaptered `.m4b` audiobooks on your own computer, with no cloud and no per-character fees. Runs on macOS, Windows 11 and Linux. |
+| `U6` | [**odysseus-notion-skill**](https://github.com/S-k404/odysseus-notion-skill) | Shipped | Lets a local AI model in Odysseus search and read my Notion as it needs to. Strictly read-only, and nothing from Notion is ever saved to disk. |
+| `U7` | [**odysseus-speech-tools**](https://github.com/S-k404/odysseus-speech-tools) | Shipped | Gives my local AI workspace, Odysseus, a voice and ears: Kokoro speech and Faster-Whisper transcription in a local Docker engine, plus scripts that read documents aloud. |
 
 ### Files and data
 
-| Sheet | Project | What it does |
-| --- | --- | --- |
-| `U2` | [**notion-better-export**](https://github.com/S-k404/notion-better-export) | Exports a whole Notion workspace into Obsidian: real folders, linked CSVs and Bases that mirror your Notion views. |
-| `U3` | [**music-tools**](https://github.com/S-k404/music-tools) | A CLI (`mt`) for cleaning up a local music library: cover and artist art, lyrics, wrong tags, duplicates, unknown songs (Shazam), messy folders, mix chapters and loudness. Every tool previews first. |
-| `U4` | [**better-vert**](https://github.com/S-k404/better-vert) | Local-first universal converter: 250+ formats through FFmpeg and ImageMagick, anything to Markdown, PDF merge and split. Web UI and CLI in one Docker container. |
-| `U9` | [**grab**](https://github.com/S-k404/grab) | Fast parallel batch downloader for videos, images and files (`yt-dlp`, `gallery-dl`, `aria2c`) on macOS and Windows 11: a CLI, web GUI, Mac app and browser extension, a picker for profiles and playlists, and a headless-browser fallback for pages they don't know. |
-| `U21` | [**openfoam-mac-suite**](https://github.com/S-k404/openfoam-mac-suite) | Turnkey OpenFOAM v2512 CFD environment for macOS and Windows 11 (WSL2), with native ParaView, live convergence dashboard and aerodynamics toolkit. |
+| Sheet | Project | Status | What it does |
+| --- | --- | --- | --- |
+| `U2` | [**notion-better-export**](https://github.com/S-k404/notion-better-export) | Shipped | Moves a whole Notion workspace into Obsidian properly: real folders, relations turned into links, and Obsidian Bases that mirror your Notion database views. |
+| `U3` | [**music-tools**](https://github.com/S-k404/music-tools) | Active | One command, `mt`, that cleans up a local music library: missing cover art, artist pictures, lyrics, wrong tags, duplicates and messy folders. Every tool previews first. |
+| `U4` | [**better-vert**](https://github.com/S-k404/better-vert) | Shipped | A file converter that runs entirely on your own machine: 250+ formats through FFmpeg and ImageMagick, and anything to Markdown, in one Docker container. |
+| `U9` | [**grab**](https://github.com/S-k404/grab) | Shipped | Paste a link and it downloads: videos, whole playlists, image galleries or plain files. A CLI, a browser GUI, a Mac app and a browser extension, for macOS and Windows 11. |
+| `U21` | [**openfoam-mac-suite**](https://github.com/S-k404/openfoam-mac-suite) | Shipped | OpenFOAM fluid simulation that just works on a Mac or Windows 11: the solver runs in Docker, results open in native ParaView, and a browser dashboard shows the run converging. |
 
 ### Hardware
 
-| Sheet | Project | What it does |
-| --- | --- | --- |
-| `U15` | [**esp32-sensor-probe**](https://github.com/S-k404/esp32-sensor-probe) | ESP32 + BME280 probe with a colour IPS screen and four display modes, plus an Arduino Uno DHT22 + OLED weather station. |
-| `U16` | [**heater-driver-v4**](https://github.com/S-k404/heater-driver-v4) | 12 V / 100 W through-hole PCB heater driver with latching over-current and over-temperature protection, a placement guide and a simulation. |
-| `U17` | [**solder-reflow-pad**](https://github.com/S-k404/solder-reflow-pad) | KiCad hotplate PCB: a copper-spiral heater with an ATtiny1614 controller, an OLED, buttons and a buzzer. |
-| `U18` | [**pi5-homelab-rack**](https://github.com/S-k404/pi5-homelab-rack) | A printed 10-inch, 9U mini rack for a Raspberry Pi 5, a 7-inch screen and a gateway, with every CAD and print file. |
-| `U23` | [**card-wallet**](https://github.com/S-k404/card-wallet) | Minimalist mechanical card wallet plate designed as an 85.6 × 54.0 mm FR-4 printed circuit board in KiCad. |
+| Sheet | Project | Status | What it does |
+| --- | --- | --- | --- |
+| `U15` | [**esp32-sensor-probe**](https://github.com/S-k404/esp32-sensor-probe) | Prototype | Two small desk weather probes: an ESP32 with a BME280 and a colour screen, and an Arduino Uno with a DHT22 and an OLED that needs no libraries at all. |
+| `U16` | [**heater-driver-v4**](https://github.com/S-k404/heater-driver-v4) | Prototype | A 12 V, 100 W heater driver board that can't cook itself: it shuts off within microseconds of a short or at about 84 °C, and stays off until you press reset. |
+| `U17` | [**solder-reflow-pad**](https://github.com/S-k404/solder-reflow-pad) | Prototype | A circuit board that is its own hotplate: 12 V through a copper spiral heats it for reflowing small SMD boards, with an ATtiny1614 controller and my own silkscreen art. |
+| `U18` | [**pi5-homelab-rack**](https://github.com/S-k404/pi5-homelab-rack) | Active | A 3D-printed 10-inch mini rack for my Raspberry Pi 5 homelab: router, PoE switch, touchscreen, Pi and UPS in one box small enough to pack in a carry-on. |
+| `U23` | [**card-wallet**](https://github.com/S-k404/card-wallet) | Prototype | A slim card wallet made from two circuit boards: plain FR-4 plates the exact size of a bank card, held together with M2 screws or an elastic band. |
 
 ### Apps and terminal
 
-| Sheet | Project | What it does |
-| --- | --- | --- |
-| `U5` | [**music-visualiser**](https://github.com/S-k404/music-visualiser) | Two visualisers: a cross-platform terminal app (macOS, Linux, Windows 11) with real-time ASCII/pixel album art, waveform and spectrum, and ESP32 + OLED firmware that shows a live spectrum over Bluetooth. |
-| `U11` | [**flight-live**](https://github.com/S-k404/flight-live) | iPhone flight tracker with a Flighty-style Live Activity and Dynamic Island, a Home Screen widget, Siri and Shortcuts, boarding passes, and Notion, calendar and Flighty import. |
-| `U12` | [**study-copilot**](https://github.com/S-k404/study-copilot) | Cross-platform desktop and macOS menu bar study copilot: select part of your screen or copy text and get a step-by-step explanation from Claude, Gemini or an offline mock engine, plus a local practice quiz. |
-| `U19` | [**mc-server-manager**](https://github.com/S-k404/mc-server-manager) | Local Minecraft server manager (`mc` CLI and Textual TUI) for macOS, Linux and Windows 11 with automatic world backups, Docker/native runtimes and VPN port-forwarding diagnostics. |
-| `U13` | [**fetch3d**](https://github.com/S-k404/fetch3d) | 3D rotating Apple-logo system fetch for macOS, Linux and Windows 11, in zero-dependency pure C using native OS telemetry. |
-| `U14` | [**ascii-dino**](https://github.com/S-k404/ascii-dino) | Chrome Dino endless runner in the terminal (Python `curses` on POSIX, VT100/`msvcrt` on Windows 11, Docker), with three difficulties and auto-play. |
+| Sheet | Project | Status | What it does |
+| --- | --- | --- | --- |
+| `U5` | [**music-visualiser**](https://github.com/S-k404/music-visualiser) | Shipped | A music player that draws in the terminal, with album art, a live spectrum and karaoke lyrics, and an ESP32 that shows the same spectrum on a tiny OLED over Bluetooth. |
+| `U11` | [**flight-live**](https://github.com/S-k404/flight-live) | Shipped | A flight tracker for iPhone that puts the countdown on your Lock Screen and the gate in your Dynamic Island, using free live data from adsb.lol and adsbdb.com. |
+| `U12` | [**study-copilot**](https://github.com/S-k404/study-copilot) | Shipped | Select part of your screen or copy some text, and get a step-by-step explanation. Lives in the Mac menu bar, or in a small window on Windows 11 and Linux. |
+| `U19` | [**mc-server-manager**](https://github.com/S-k404/mc-server-manager) | Active | One command and a terminal dashboard to create, run and back up Minecraft servers on your own machine, for friends to join. It never deletes a world. |
+| — | [**splitnet**](https://github.com/S-k404/splitnet) | Active | Use Wi-Fi and your phone's data at the same time on a Mac, Windows PC or Linux machine, with rules that decide which connection each app and site takes. |
+| `U13` | [**fetch3d**](https://github.com/S-k404/fetch3d) | Shipped | Your computer's specs beside a spinning 3D Apple logo drawn in ASCII. One C file with no dependencies, for macOS, Linux and Windows 11. |
+| `U14` | [**ascii-dino**](https://github.com/S-k404/ascii-dino) | Shipped | The offline Chrome dinosaur game, redrawn for the terminal. Pure Python, runs on macOS, Linux and Windows 11 or in Docker, and can play itself. |
 
 ### Forks I contribute to
 
